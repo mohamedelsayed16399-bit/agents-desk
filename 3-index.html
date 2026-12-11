@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <link rel="icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230b1220'/><circle cx='32' cy='30' r='11' fill='%2338bdf8'/><rect x='16' y='46' width='32' height='6' rx='3' fill='%2322c55e'/></svg>">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080c18">
+<meta name="robots" content="noindex,nofollow">
+<title>مكتب الوكلاء · Instinct</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:#080c18;
+  background-image:radial-gradient(680px 420px at 85% -8%,rgba(56,189,248,.18),transparent 60%),
+                   radial-gradient(560px 380px at 0% 4%,rgba(129,140,248,.20),transparent 62%);
+  background-repeat:no-repeat;
+  color:#eef2ff;
+  font-family:"Segoe UI",system-ui,-apple-system,Tahoma,"Noto Naskh Arabic",sans-serif;
+  line-height:1.65;
+  font-size:15px;
+  padding:14px 12px 30px;
+}
+.wrap{max-width:600px;margin:0 auto}
+.hero{
+  background:linear-gradient(160deg,#1b2447,#121a30 62%);
+  border:1px solid rgba(255,255,255,.09);
+  border-radius:20px;
+  padding:18px 16px 16px;
+  box-shadow:0 16px 34px rgba(0,0,0,.35);
+}
+.kicker{font-size:11.5px;letter-spacing:.4px;color:#8ea2d6;margin:0 0 6px}
+h1{font-size:26px;margin:0 0 4px;font-weight:800;letter-spacing:-.2px}
+.sub{margin:0;color:#a9b6d8;font-size:13.5px}
+.stamp{
+  margin-top:12px;display:inline-block;font-size:12px;color:#cdd7f5;
+  background:rgba(96,165,250,.12);border:1px solid rgba(96,165,250,.28);
+  padding:5px 11px;border-radius:999px;
+}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 0}
+.stat{
+  background:#121a30;border:1px solid rgba(255,255,255,.08);border-radius:14px;
+  padding:10px 8px;text-align:center;
+}
+.stat b{display:block;font-size:22px;line-height:1.2}
+.stat span{display:block;font-size:11.5px;color:#9aa8cc;margin-top:2px}
+.stat.live b{color:#34d399}
+.stat.user b{color:#fbbf24}
+.summary{
+  margin:12px 0 0;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.07);
+  border-radius:14px;padding:10px 13px;font-size:13.5px;color:#c7d2ee;
+}
+.summary b{color:#fff}
+.sec{margin-top:22px}
+h2{
+  font-size:16px;margin:0 0 2px;display:flex;align-items:center;gap:8px;font-weight:800;
+}
+h2 em{
+  font-style:normal;font-size:11.5px;font-weight:700;color:#0b1020;background:#9fb0d8;
+  border-radius:999px;padding:1px 8px;margin-inline-start:auto;
+}
+.secnote{margin:0 0 10px;font-size:11.5px;color:#7f8db3}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:0 0 auto}
+.dot.live{background:#34d399;box-shadow:0 0 0 3px rgba(52,211,153,.16)}
+.dot.user{background:#fbbf24;box-shadow:0 0 0 3px rgba(251,191,36,.16)}
+.dot.world{background:#60a5fa;box-shadow:0 0 0 3px rgba(96,165,250,.16)}
+.dot.idle{background:#8d9bbd;box-shadow:0 0 0 3px rgba(141,155,189,.14)}
+.card{
+  background:#111830;border:1px solid rgba(255,255,255,.075);border-radius:16px;
+  padding:12px 13px;margin-bottom:9px;
+}
+.card .head{display:flex;align-items:center;gap:8px}
+.card h3{font-size:14.5px;margin:0;font-weight:700}
+.card .desc{margin:6px 0 9px;font-size:13px;color:#b7c4e4}
+.meta{display:flex;flex-wrap:wrap;gap:6px}
+.kv{
+  font-size:11.5px;color:#cbd5ef;background:rgba(255,255,255,.055);
+  border:1px solid rgba(255,255,255,.06);border-radius:9px;padding:3px 8px;
+  display:inline-flex;gap:6px;align-items:baseline;
+}
+.kv i{font-style:normal;color:#7d8bb0;font-size:10.5px}
+.todo{
+  margin-top:9px;font-size:11.5px;color:#dbe3f7;border-top:1px dashed rgba(255,255,255,.09);
+  padding-top:8px;display:flex;gap:7px;align-items:baseline;
+}
+.todo span{color:#7d8bb0;font-size:10.5px;flex:0 0 auto}
+.empty{font-size:12.5px;color:#6f7da2;margin:0 0 8px}
+.legend{
+  margin-top:24px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.07);
+  border-radius:16px;padding:13px 14px;
+}
+.legend h4{margin:0 0 7px;font-size:13px}
+.legend ul{margin:0;padding-inline-start:16px;font-size:12px;color:#9fadcf}
+.legend li{margin-bottom:4px}
+.foot{margin-top:16px;text-align:center;font-size:11px;color:#5f6c8c}
+@media (min-width:430px){
+  body{font-size:15.5px;padding:18px 16px 34px}
+  h1{font-size:29px}
+  .stat b{font-size:24px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+<p class="kicker">Instinct · لوحة المتابعة</p>
+<h1>مكتب الوكلاء</h1>
+<p class="sub">كل وكيل شغال على إيه، وآخر مرة اتحرك إمتى، ومستني إيه.</p>
+<div class="stamp">آخر تحديث: الجمعة 11 ديسمبر 2026 · 12:18 ص</div>
+</header>
+<section class="stats">
+<div class="stat"><b>20</b><span>وكيل</span></div>
+<div class="stat live"><b>9</b><span>شغالين دلوقتي</span></div>
+<div class="stat user"><b>3</b><span>مستنيين محمد</span></div>
+</section>
+<p class="summary">فيه <b>28</b> تودو مفتوح، <b>12</b> منهم على محمد و<b>1</b> مستني حاجة من برة. والباقي شغل ماشي.</p>
+<section class="sec"><h2><span class="dot live"></span>شغالين دلوقتي<em>9</em></h2><p class="secnote">عندهم شغل ماشي أو نشاط في آخر ٦ ساعات.</p><article class="card"><div class="head"><span class="dot live"></span><h3>وكيل الملفات</h3></div><p class="desc">بيقرا 4 ملفات بعتهم محمد ويطلع ملخص لكل واحد</p><div class="meta"><span class="kv"><i>آخر نشاط</i>دلوقتي</span><span class="kv"><i>الويك الجاي</i>مفيش</span></div><div class="todo"><span>التودو</span>تطوير كل مستودعاته (باص المصرى مستثنى)</div></article><article class="card"><div class="head"><span class="dot live"></span><h3>تطوير التطبيقات</h3></div><p class="desc">جولات تطوير على تطبيقاته وأدواته</p><div class="meta"><span class="kv"><i>آخر نشاط</i>دلوقتي</span><span class="kv"><i>الويك الجاي</i>مفيش</span></div><div class="todo"><span>التودو</span>تطوير كل مستودعاته (باص المصرى مستثنى)</div></article><article class="card"><div class="head"><span class="dot live"></span><h3>تطوير الألعاب</h3></div><p class="desc">جولات تطوير على ألعابه (3D وأركيد)</p><div class="meta"><span class="kv"><i>آخر نشاط</i>دلوقتي</span><span class="kv"><i>الويك الجاي</i>مفيش</span></div><div class="todo"><span>التودو</span>تطوير كل مستودعاته (باص المصرى مستثنى)</div></article><article class="card"><div class="head"><span class="dot live"></span><h3>غرفة الفريق · المتابعة</h3></div><p class="desc">بيتابع غرفة الفريق كل 10 دقايق ويبلّغ</p><div class="meta"><span class="kv"><i>آخر نشاط</i>قبل 7 دقايق</span><span class="kv"><i>ويك متكرر</i>بعد دقيقتين · 12:20 ص</span></div></article><article class="card"><div class="head"><span class="dot live"></span><h3>نجم · النشر</h3></div><p class="desc">بوت نجم على تيليجرام: تسليم نسخة جديدة</p><div class="meta"><span class="kv"><i>آخر نشاط</i>قبل 7 ساعات</span><span class="kv"><i>ويك مرة واحدة</i>بعد ساعة · 2:05 ص</span></div><div class="todo"><span>التودو</span>نجم: استضافة وتطوير</div></article><article class="card"><div class="head"><span class="dot live"></span><h3>ملعب · الفحص</h3></div><p class="desc">بيفحص كل أداة ولعبة على منصة ملعب ويصلّح المكسور</p><div class="meta"><span class="kv"><i>آخر نشاط</i>قبل ساعتين</span><span class="kv"><i>الويك الجاي</i>مفيش</span></div><div class="todo"><span>التودو</span>منصة ملعب: كل حاجة اتفحصت والمكسور اتصلح</div></article><article class="card"><div class="head"><span class="dot live"></span><h3>غرفة الفريق · الطلبات</h3></div><p class="desc">بيقرا طلبات غرفة الفريق ويشتغل عليها</p><div class="meta"><span class="kv"><i>آخر نشاط</i>قبل 5 ساعات</span><span class="kv"><i>ويك متكرر</i>بعد 55 دقيقة · 1:13 ص</span></div><div class="todo"><span>التودو</span>طلبات غرفة الفريق</div></article><article class="card"><div class="head"><span class="dot live"></span><h3>المهام الاستباقية</h3></div><p class="desc">بيبص على اللي ناقص ويقترح يعمله</p><div class="meta"><span class="kv"><i>آخر نشاط</i>قبل 5 ساعات</span><span class="kv"><i>ويك متكرر</i>بعد ساعتين · 2:54 ص</span></div></article><article class="card"><div class="head"><span class="dot live"></span><h3>مسح الجودة</h3></div><p class="desc">بيفحص كل مستودعاته على Pages ويصلّح المكسور</p><div class="meta"><span class="kv"><i>آخر نشاط</i>دلوقتي</span><span class="kv"><i>الويك الجاي</i>مفيش</span></div></article></section>
+<section class="sec"><h2><span class="dot user"></span>مستنيين حاجة من محمد<em>3</em></h2><p class="secnote">التودو بتاعهم مالكها محمد، يعني القرار أو الموافقة عنده.</p><article class="card"><div class="head"><span class="dot user"></span><h3>آخر شكوى · التنسيق</h3></div><p class="desc">تنسيق الصفحات وإصلاح الدخول للقصة</p><div class="meta"><span class="kv"><i>آخر نشاط</i>قبل 4 أيام</span><span class="kv"><i>الويك الجاي</i>مفيش</span></div><div class="todo"><span>التودو</span>آخر شكوى: التنسيق والدخول</div></article><article class="card"><div class="head"><span class="dot user"></span><h3>آخر شكوى · النسخة الكاملة</h3></div><p class="desc">كتابة الرواية كاملة ومراجعتها وتسليمها</p><div class="meta"><span class="kv"><i>آخر نشاط</i>قبل 4 أيام</span><span class="kv"><i>الويك الجاي</i>مفيش</span></div><div class="todo"><span>التودو</span>آخر شكوى: النسخة الكاملة</div></article><article class="card"><div class="head"><span class="dot user"></span><h3>الفيديو اليومي</h3></div><p class="desc">فيديو جديد كل يوم على قناة حكايات من الأرشيف</p><div class="meta"><span class="kv"><i>آخر نشاط</i>قبل 7 ساعات</span><span class="kv"><i>ويك متكرر</i>بعد 8 ساعات · 8:30 ص</span></div><div class="todo"><span>التودو</span>صفحة سلسلة AI على تيك توك</div></article></section>
+<section class="sec"><h2><span class="dot world"></span>مستنيين حاجة من برة<em>1</em></h2><p class="secnote">مستنيين نتيجة من نظام أو جهة تانية مش من إيدنا.</p><article class="card"><div class="head"><span class="dot world"></span><h3>وشوش · v62</h3></div><p class="desc">تطبيق وشوش: ترتيب صور في مجلدات بالوش</p><div class="meta"><span class="kv"><i>آخر نشاط</i>امبارح</span><span class="kv"><i>الويك الجاي</i>مفيش</span></div><div class="todo"><span>التودو</span>تطبيق أندرويد يرتّب صور محمد بالوش</div></article></section>
+<section class="sec"><h2><span class="dot idle"></span>واقفين على طاولة الانتظار<em>7</em></h2><p class="secnote">خلّصوا خطوتهم، مفيش ويك ولا تودو مستني، ومستنيين مهمة جديدة.</p><article class="card"><div class="head"><span class="dot idle"></span><h3>دليل الأسلوب</h3></div><p class="desc">دليل أسلوب الكلام عشان نجم يرد زي Instinct</p><div class="meta"><span class="kv"><i>آخر نشاط</i>قبل 19 ساعة</span><span class="kv"><i>الويك الجاي</i>مفيش</span></div><div class="todo"><span>التودو</span>نجم: استضافة وتطوير</div></article><article class="card"><div class="head"><span class="dot idle"></span><h3>نجم · الاستضافة</h3></div><p class="desc">استضافة بوت نجم على Cloudflare من غير كارت</p><div class="meta"><span class="kv"><i>آخر نشاط</i>قبل 7 ساعات</span><span class="kv"><i>الويك الجاي</i>مفيش</span></div><div class="todo"><span>التودو</span>نجم: استضافة وتطوير</div></article><article class="card"><div class="head"><span class="dot idle"></span><h3>أغلفة الشورتس</h3></div><p class="desc">3 أغلفة شورتس ناقصة على القناة</p><div class="meta"><span class="kv"><i>آخر نشاط</i>قبل 3 أيام</span><span class="kv"><i>الويك الجاي</i>مفيش</span></div><div class="todo"><span>التودو</span>أغلفة الـ3 شورتس الناقصة</div></article><article class="card"><div class="head"><span class="dot idle"></span><h3>مدينة الأرق · جولة A</h3></div><p class="desc">رواية مدينة الأرق: جولة تطوير بتقييمات رقمية</p><div class="meta"><span class="kv"><i>آخر نشاط</i>قبل 3 أيام</span><span class="kv"><i>الويك الجاي</i>مفيش</span></div><div class="todo"><span>التودو</span>الروايات: جولات التطوير</div></article><article class="card"><div class="head"><span class="dot idle"></span><h3>آخر شكوى · الغلاف</h3></div><p class="desc">غلاف A5 ورسومات داخلية للرواية</p><div class="meta"><span class="kv"><i>آخر نشاط</i>قبل 4 أيام</span><span class="kv"><i>الويك الجاي</i>مفيش</span></div></article><article class="card"><div class="head"><span class="dot idle"></span><h3>تبديل الوجوه</h3></div><p class="desc">تبديل وجوه وصناعة فيديو من غير API</p><div class="meta"><span class="kv"><i>آخر نشاط</i>قبل 4 أيام</span><span class="kv"><i>الويك الجاي</i>مفيش</span></div><div class="todo"><span>التودو</span>مشروع برمجي كبير</div></article><article class="card"><div class="head"><span class="dot idle"></span><h3>التنسيق الخارجي</h3></div><p class="desc">تنسيق مع أنظمة عملاء تانيين</p><div class="meta"><span class="kv"><i>آخر نشاط</i>مش مسجل</span><span class="kv"><i>الويك الجاي</i>مفيش</span></div></article></section>
+<div class="legend"><h4>الحالة بتتحسب إزاي</h4><ul>
+<li><b>شغالين دلوقتي:</b> وكيل عنده ويك جاي أو نشاط في آخر ٦ ساعات، ومفيش تودو واقف على حد.</li>
+<li><b>مستنيين محمد:</b> التودو المرتبط بالوكيل مالكها محمد.</li>
+<li><b>مستنيين حاجة برة:</b> التودو مالكها جهة برة.</li>
+<li><b>واقفين:</b> مفيش ويك جاي ومفيش تودو مرتبط ومفيش نشاط قريب.</li>
+</ul></div>
+<p class="foot">الصفحة دي لقطة من بيانات حقيقية وقت التحديث، مش بتتحدث لوحدها.</p>
+</div>
+</body>
+</html>
